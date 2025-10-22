@@ -1,0 +1,58 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+p ,li{
+    font-size: 50px;
+    margin: 1em;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    height: 200px;
+    align-items: center;
+    border: 1px solid black;
+    margin: 10px;
+    border-radius: 25px;
+}
+
+nav > ul{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+img{
+    width: 50px;
+}
+
+.login-btn{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    width: 500px;
+    height: 30%;
+
+}
+
+.container-product{
+    display: grid;
+    grid-template-areas: "container-images container-info";
+
+
+}
+
+
+.container-images{
+    grid-area: container-images;
+}
+
+.container-info{
+    grid-area: container-info;
+}
+.main-image{
+    width: 300px;
+}
